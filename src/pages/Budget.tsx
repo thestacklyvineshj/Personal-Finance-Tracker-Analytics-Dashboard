@@ -79,7 +79,7 @@ export const BudgetPage: React.FC = () => {
         {/* Left column: Budget Setter Block */}
         <div 
           id="budget-setter-panel"
-          className="rounded-2xl border border-slate-200 bg-white p-5 shadow-sm space-y-4 lg:col-span-1 h-fit"
+          className="card-hover rounded-2xl border border-slate-200 bg-white p-5 shadow-sm space-y-4 lg:col-span-1 h-fit"
         >
           <div className="flex items-center gap-1.5 text-xs font-bold text-slate-800 border-b border-slate-100 pb-2.5">
             <Target className="h-4 w-4 text-indigo-500" />
@@ -93,7 +93,7 @@ export const BudgetPage: React.FC = () => {
               <select
                 value={selectedCategory}
                 onChange={(e) => setSelectedCategory(e.target.value)}
-                className="w-full appearance-none rounded-xl border border-slate-200 bg-white px-3.5 py-2.5 text-xs text-slate-800 focus:border-indigo-500 focus:outline-none"
+                className="input-hover w-full appearance-none rounded-xl border border-slate-200 bg-white px-3.5 py-2.5 text-xs text-slate-800 focus:border-indigo-500 focus:outline-none"
                 disabled={isEditing} // category cannot be switted in edit, delete and recreate instead
               >
                 <option value="">Choose category...</option>
@@ -121,7 +121,7 @@ export const BudgetPage: React.FC = () => {
                   placeholder="e.g. 5000"
                   value={limitAmount}
                   onChange={(e) => setLimitAmount(e.target.value)}
-                  className="w-full rounded-xl border border-slate-200 bg-white pl-8 pr-3.5 py-2.5 text-xs text-slate-850 focus:border-indigo-500 focus:outline-none"
+                  className="input-hover w-full rounded-xl border border-slate-200 bg-white pl-8 pr-3.5 py-2.5 text-xs text-slate-850 focus:border-indigo-500 focus:outline-none"
                   required
                 />
               </div>
@@ -130,7 +130,7 @@ export const BudgetPage: React.FC = () => {
             <button
               type="submit"
               disabled={!selectedCategory || !limitAmount || parseFloat(limitAmount) <= 0}
-              className="w-full flex items-center justify-center gap-1.5 rounded-xl bg-indigo-600 py-2.5 text-xs font-semibold text-white transition-opacity hover:opacity-95 disabled:bg-slate-100 disabled:text-slate-400 disabled:cursor-not-allowed"
+              className="btn-primary-hover w-full flex items-center justify-center gap-1.5 rounded-xl bg-indigo-600 py-2.5 text-xs font-semibold text-white hover:bg-indigo-700 disabled:bg-slate-100 disabled:text-slate-400 disabled:cursor-not-allowed disabled:hover:transform-none disabled:hover:shadow-none"
             >
               <span>{isEditing ? 'Update Goal' : 'Establish Goal'}</span>
             </button>

@@ -84,7 +84,7 @@ export const TransactionsPage: React.FC<TransactionsPageProps> = ({
 
         <button
           onClick={onAddTransactionClick}
-          className="flex items-center justify-center gap-1.5 rounded-xl bg-indigo-600 px-4 py-2.5 text-xs font-semibold text-white shadow-sm transition-all hover:bg-indigo-700"
+          className="btn-primary-hover flex items-center justify-center gap-1.5 rounded-xl bg-indigo-600 px-4 py-2.5 text-xs font-semibold text-white shadow-sm hover:bg-indigo-700"
         >
           <Plus className="h-4 w-4" />
           <span>Add Transaction</span>
@@ -92,7 +92,7 @@ export const TransactionsPage: React.FC<TransactionsPageProps> = ({
       </div>
 
       {/* Filter and Search Bar Card */}
-      <div className="rounded-2xl border border-gray-100 bg-white p-5 shadow-sm space-y-4">
+      <div className="card-hover rounded-2xl border border-gray-100 bg-white p-5 shadow-sm space-y-4">
         <div className="flex items-center gap-1.5 text-xs font-bold text-gray-800 border-b border-gray-50 pb-2.5">
           <Filter className="h-4 w-4 text-indigo-500" />
           <span>Search & Filter Criteria</span>
@@ -109,7 +109,7 @@ export const TransactionsPage: React.FC<TransactionsPageProps> = ({
               placeholder="Search by description or notes..."
               value={activeFilters.search}
               onChange={(e) => handleFilterChange({ search: e.target.value })}
-              className="w-full rounded-xl border border-gray-105 bg-gray-50/10 pl-9 pr-3.5 py-2 text-xs text-gray-800 transition-all focus:border-indigo-500 focus:bg-white focus:outline-none"
+              className="input-hover w-full rounded-xl border border-gray-105 bg-gray-50/10 pl-9 pr-3.5 py-2 text-xs text-gray-800 focus:border-indigo-500 focus:bg-white focus:outline-none"
             />
           </div>
 
@@ -118,7 +118,7 @@ export const TransactionsPage: React.FC<TransactionsPageProps> = ({
             <select
               value={activeFilters.type}
               onChange={(e) => handleFilterChange({ type: e.target.value as any })}
-              className="w-full appearance-none rounded-xl border border-gray-105 bg-white px-3 py-2 text-xs text-gray-700 focus:border-indigo-500 focus:outline-none"
+              className="input-hover w-full appearance-none rounded-xl border border-gray-105 bg-white px-3 py-2 text-xs text-gray-700 focus:border-indigo-500 focus:outline-none"
             >
               <option value="all">All Types</option>
               <option value="income">Income</option>
@@ -131,7 +131,7 @@ export const TransactionsPage: React.FC<TransactionsPageProps> = ({
             <select
               value={activeFilters.category}
               onChange={(e) => handleFilterChange({ category: e.target.value })}
-              className="w-full appearance-none rounded-xl border border-gray-105 bg-white px-3 py-2 text-xs text-gray-700 focus:border-indigo-500 focus:outline-none"
+              className="input-hover w-full appearance-none rounded-xl border border-gray-105 bg-white px-3 py-2 text-xs text-gray-700 focus:border-indigo-500 focus:outline-none"
             >
               <option value="all">All Categories</option>
               {categories.map((cat) => (
@@ -147,7 +147,7 @@ export const TransactionsPage: React.FC<TransactionsPageProps> = ({
             <select
               value={activeFilters.dateRange}
               onChange={(e) => handleFilterChange({ dateRange: e.target.value as any })}
-              className="w-full appearance-none rounded-xl border border-gray-105 bg-white px-3 py-2 text-xs text-gray-700 focus:border-indigo-500 focus:outline-none"
+              className="input-hover w-full appearance-none rounded-xl border border-gray-105 bg-white px-3 py-2 text-xs text-gray-700 focus:border-indigo-500 focus:outline-none"
             >
               <option value="all">All Time</option>
               <option value="week">Last 7 Days</option>
@@ -162,7 +162,7 @@ export const TransactionsPage: React.FC<TransactionsPageProps> = ({
           <div className="flex items-center justify-end">
             <button
               onClick={handleResetFilters}
-              className="flex items-center gap-1 rounded-lg border border-gray-150 px-3 py-1.5 text-xs font-semibold text-gray-500 hover:bg-gray-55 hover:text-gray-900 transition-colors"
+              className="btn-secondary-hover flex items-center gap-1 rounded-lg border border-gray-150 px-3 py-1.5 text-xs font-semibold text-gray-500 hover:bg-gray-55 hover:text-gray-900"
             >
               <RefreshCw className="h-3 w-3" />
               <span>Reset Filters</span>

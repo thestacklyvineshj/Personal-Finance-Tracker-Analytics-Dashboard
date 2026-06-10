@@ -17,8 +17,8 @@ export const EmptyState: React.FC<EmptyStateProps> = ({
   onActionClick,
 }) => {
   return (
-    <div className="flex flex-col items-center justify-center rounded-2xl border border-dashed border-gray-200 bg-white p-12 text-center shadow-sm">
-      <div className="relative flex h-14 w-14 items-center justify-center rounded-2xl bg-indigo-50 text-indigo-500 mb-4">
+    <div className="card-hover flex flex-col items-center justify-center rounded-2xl border border-dashed border-gray-200 bg-white p-12 text-center shadow-sm">
+      <div className="brand-logo-hover relative flex h-14 w-14 items-center justify-center rounded-2xl bg-indigo-50 text-indigo-500 mb-4">
         <PackageOpen className="h-7 w-7" />
         <Sparkles className="absolute -top-1 -right-1 h-3.5 w-3.5 text-indigo-400" />
       </div>
@@ -31,7 +31,7 @@ export const EmptyState: React.FC<EmptyStateProps> = ({
         {onClearFilters && (
           <button
             onClick={onClearFilters}
-            className="rounded-lg border border-gray-200 bg-white px-4 py-2 text-xs font-semibold text-gray-600 transition-colors hover:bg-gray-50 hover:text-gray-900"
+            className="btn-secondary-hover rounded-lg border border-gray-200 bg-white px-4 py-2 text-xs font-semibold text-gray-600 hover:bg-gray-50 hover:text-gray-900"
           >
             Clear Active Filters
           </button>
@@ -40,7 +40,7 @@ export const EmptyState: React.FC<EmptyStateProps> = ({
         {actionLabel && onActionClick && (
           <button
             onClick={onActionClick}
-            className="rounded-lg bg-indigo-600 px-4 py-2 text-xs font-semibold text-white transition-opacity hover:opacity-90"
+            className="btn-primary-hover rounded-lg bg-indigo-600 px-4 py-2 text-xs font-semibold text-white hover:bg-indigo-700"
           >
             {actionLabel}
           </button>

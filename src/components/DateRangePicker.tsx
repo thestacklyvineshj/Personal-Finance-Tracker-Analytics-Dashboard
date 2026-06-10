@@ -25,10 +25,10 @@ export const DateRangePicker: React.FC<DateRangePickerProps> = ({ value, onChang
           <button
             key={opt.value}
             onClick={() => onChange(opt.value)}
-            className={`rounded-lg px-3 py-1.5 text-xs font-semibold tracking-tight transition-all ${
+            className={`chip-hover rounded-lg px-3 py-1.5 text-xs font-semibold tracking-tight ${
               value === opt.value
                 ? 'bg-white text-indigo-600 shadow-xs'
-                : 'text-gray-500 hover:text-gray-900'
+                : 'text-gray-500 hover:bg-white/60 hover:text-gray-900'
             }`}
           >
             {opt.label}

@@ -41,7 +41,7 @@ export const Sidebar: React.FC<SidebarProps> = ({ isOpen, onClose }) => {
       >
         {/* Brand Header */}
         <div className="flex items-center gap-3 px-2 mb-10">
-          <div className="flex h-8 w-8 items-center justify-center rounded-lg bg-indigo-600 text-white shadow-sm">
+          <div className="brand-logo-hover flex h-8 w-8 items-center justify-center rounded-lg bg-indigo-600 text-white shadow-sm">
             <Wallet className="h-5 w-5" />
           </div>
           <div>
@@ -59,9 +59,9 @@ export const Sidebar: React.FC<SidebarProps> = ({ isOpen, onClose }) => {
                 to={item.path}
                 onClick={onClose}
                 className={({ isActive }) =>
-                  `flex items-center gap-3 rounded-xl px-4 py-2.5 text-sm font-medium transition-all ${
+                  `nav-item-hover flex items-center gap-3 rounded-xl px-4 py-2.5 text-sm font-medium ${
                     isActive
-                      ? 'bg-slate-100 text-indigo-600'
+                      ? 'bg-slate-100 text-indigo-600 shadow-sm'
                       : 'text-slate-500 hover:bg-slate-50 hover:text-slate-800'
                   }`
                 }

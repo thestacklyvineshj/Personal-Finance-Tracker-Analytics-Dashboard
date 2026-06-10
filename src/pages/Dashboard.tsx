@@ -58,7 +58,7 @@ export const Dashboard: React.FC<DashboardProps> = ({
       {/* Summary KPI Cards Grid */}
       <div className="grid grid-cols-1 gap-6 sm:grid-cols-2 lg:grid-cols-4">
         {/* Card 1: Total Balance */}
-        <div className="rounded-2xl border border-slate-200 bg-white p-5 shadow-sm">
+        <div className="card-hover rounded-2xl border border-slate-200 bg-white p-5 shadow-sm">
           <div className="flex items-center justify-between">
             <span className="text-xs font-semibold text-slate-400 uppercase tracking-wider">Total Balance</span>
             <span className="flex h-9 w-9 items-center justify-center rounded-xl bg-slate-50 text-slate-500">
@@ -74,7 +74,7 @@ export const Dashboard: React.FC<DashboardProps> = ({
         </div>
 
         {/* Card 2: Income */}
-        <div className="rounded-2xl border border-slate-200 bg-white p-5 shadow-sm">
+        <div className="card-hover rounded-2xl border border-slate-200 bg-white p-5 shadow-sm">
           <div className="flex items-center justify-between">
             <span className="text-xs font-semibold text-slate-400 uppercase tracking-wider">Total Income</span>
             <span className="flex h-9 w-9 items-center justify-center rounded-xl bg-emerald-50 text-emerald-600">
@@ -90,7 +90,7 @@ export const Dashboard: React.FC<DashboardProps> = ({
         </div>
 
         {/* Card 3: Expenses */}
-        <div className="rounded-2xl border border-slate-200 bg-white p-5 shadow-sm">
+        <div className="card-hover rounded-2xl border border-slate-200 bg-white p-5 shadow-sm">
           <div className="flex items-center justify-between">
             <span className="text-xs font-semibold text-slate-400 uppercase tracking-wider">Total Expenses</span>
             <span className="flex h-9 w-9 items-center justify-center rounded-xl bg-rose-50 text-rose-500">
@@ -106,7 +106,7 @@ export const Dashboard: React.FC<DashboardProps> = ({
         </div>
 
         {/* Card 4: Savings Rate */}
-        <div className="rounded-2xl border border-slate-200 bg-white p-5 shadow-sm">
+        <div className="card-hover rounded-2xl border border-slate-200 bg-white p-5 shadow-sm">
           <div className="flex items-center justify-between">
             <span className="text-xs font-semibold text-slate-400 uppercase tracking-wider">Savings Rate</span>
             <span className="flex h-9 w-9 items-center justify-center rounded-xl bg-indigo-50 text-indigo-600">
@@ -130,7 +130,7 @@ export const Dashboard: React.FC<DashboardProps> = ({
       {/* Visual Analytics Charts Grid */}
       <div className="grid grid-cols-1 gap-6 lg:grid-cols-3">
         {/* Over Time line chart */}
-        <div className="rounded-2xl border border-slate-200 bg-white p-5 shadow-sm lg:col-span-2">
+        <div className="card-hover rounded-2xl border border-slate-200 bg-white p-5 shadow-sm lg:col-span-2">
           <div className="mb-4">
             <h4 className="text-sm font-bold text-slate-800">Income vs Expenses</h4>
             <p className="text-xs text-slate-400">Chronological credit and debit comparison over the last 6 months.</p>
@@ -139,7 +139,7 @@ export const Dashboard: React.FC<DashboardProps> = ({
         </div>
 
         {/* Spending Category Pie chart */}
-        <div className="rounded-2xl border border-slate-200 bg-white p-5 shadow-sm">
+        <div className="card-hover rounded-2xl border border-slate-200 bg-white p-5 shadow-sm">
           <div className="mb-4">
             <h4 className="text-sm font-bold text-slate-800">Spending Breakdown</h4>
             <p className="text-xs text-slate-400">Percentage share per spending category (active date range).</p>
@@ -157,7 +157,7 @@ export const Dashboard: React.FC<DashboardProps> = ({
           </div>
           <Link
             to="/transactions"
-            className="flex items-center gap-1 text-xs font-semibold text-indigo-600 hover:text-indigo-700 hover:underline"
+            className="link-hover flex items-center gap-1 text-xs font-semibold text-indigo-600 hover:text-indigo-700 hover:underline"
           >
             <span>See All Transactions</span>
             <ArrowRight className="h-3.5 w-3.5" />

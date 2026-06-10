@@ -50,14 +50,14 @@ export const ConfirmDialog: React.FC<ConfirmDialogProps> = ({
         <div className="mt-6 flex justify-end gap-3 border-t border-gray-100 pt-4">
           <button
             type="button"
-            className="rounded-lg border border-gray-200 bg-white px-4 py-2 text-xs font-semibold text-gray-600 transition-colors hover:bg-gray-50 hover:text-gray-900"
+            className="btn-secondary-hover rounded-lg border border-gray-200 bg-white px-4 py-2 text-xs font-semibold text-gray-600 hover:bg-gray-50 hover:text-gray-900"
             onClick={onCancel}
           >
             {cancelLabel}
           </button>
           <button
             type="button"
-            className="rounded-lg bg-rose-600 px-4 py-2 text-xs font-semibold text-white transition-opacity hover:opacity-90"
+            className="danger-btn-hover rounded-lg bg-rose-600 px-4 py-2 text-xs font-semibold text-white hover:bg-rose-700"
             onClick={() => {
               onConfirm();
               onCancel();

@@ -27,7 +27,7 @@ export const BudgetCard: React.FC<BudgetCardProps> = ({
   onDelete,
 }) => {
   return (
-    <div className={`relative flex flex-col rounded-2xl border bg-white p-5 shadow-sm transition-all hover:shadow-md ${
+    <div className={`card-hover relative flex flex-col rounded-2xl border bg-white p-5 shadow-sm ${
       isOverBudget ? 'border-rose-200 bg-rose-50/5' : 'border-slate-200'
     }`}>
       {/* Category status header */}
@@ -45,7 +45,7 @@ export const BudgetCard: React.FC<BudgetCardProps> = ({
           {/* Edit action */}
           <button
             onClick={() => onEdit(category, monthlyLimit)}
-            className="flex h-7 w-7 items-center justify-center rounded-lg text-slate-400 transition-colors hover:bg-slate-50 hover:text-indigo-600"
+            className="icon-btn-hover flex h-7 w-7 items-center justify-center rounded-lg text-slate-400 hover:bg-slate-50 hover:text-indigo-600"
             title="Edit Budget Goal"
           >
             <Edit2 className="h-3.5 w-3.5" />
@@ -53,7 +53,7 @@ export const BudgetCard: React.FC<BudgetCardProps> = ({
           {/* Delete action */}
           <button
             onClick={() => onDelete(id)}
-            className="flex h-7 w-7 items-center justify-center rounded-lg text-slate-400 transition-colors hover:bg-slate-50 hover:text-red-500"
+            className="icon-btn-hover flex h-7 w-7 items-center justify-center rounded-lg text-slate-400 hover:bg-slate-50 hover:text-red-500"
             title="Remove Budget Goal"
           >
             <Trash2 className="h-3.5 w-3.5" />

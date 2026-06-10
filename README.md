@@ -4,6 +4,40 @@ A full-stack-style frontend application for tracking income, expenses, budgets, 
 
 ---
 
+## Screenshots
+
+### Dashboard
+
+Summary cards, income vs. expenses chart, spending breakdown pie chart, and recent transactions.
+
+![Dashboard](./screenshots/dashboard.png)
+
+### Transactions
+
+Add, edit, delete, filter, search, paginate, and export transactions as CSV.
+
+![Transactions](./screenshots/transactions.png)
+
+### Budget Goals
+
+Set monthly category limits and track progress with visual indicators.
+
+![Budget Goals](./screenshots/budget.png)
+
+### Analytics
+
+12-month cash flow, savings trends, and a structural budget audit table.
+
+![Analytics](./screenshots/analytics.png)
+
+### Settings
+
+Currency selection, category management, and data controls.
+
+![Settings](./screenshots/settings.png)
+
+---
+
 ## Why This Project Matters
 
 This is a **significant step up** from earlier assignments. For the first time, three industry-standard skills are **mandatory**, not optional:
@@ -117,17 +151,7 @@ cd Personal-Finance-Tracker-Analytics-Dashboard
 npm install
 ```
 
-### Step 2 — Environment (optional)
-
-Copy the example env file if your setup needs it:
-
-```bash
-cp .env.example .env.local
-```
-
-Most features work without API keys — data is stored in **browser localStorage**.
-
-### Step 3 — Start the dev server
+### Step 2 — Start the dev server
 
 ```bash
 npm run dev
@@ -135,7 +159,7 @@ npm run dev
 
 Open **http://localhost:3000** in your browser.
 
-### Step 4 — Type-check (TypeScript)
+### Step 3 — Type-check (TypeScript)
 
 ```bash
 npm run lint
@@ -143,7 +167,7 @@ npm run lint
 
 This runs `tsc --noEmit` and reports type errors without emitting JS files.
 
-### Step 5 — Production build
+### Step 4 — Production build
 
 ```bash
 npm run build

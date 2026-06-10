@@ -6,7 +6,110 @@
   --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
 }
 
-/* Custom shadows for a clean layered layout feel */
 .shelf-shadow {
   box-shadow: 0 4px 20px -2px rgba(100, 116, 139, 0.06), 0 2px 10px -1px rgba(100, 116, 139, 0.04);
+}
+
+.card-hover {
+  transition: transform 0.25s ease, box-shadow 0.25s ease, border-color 0.25s ease;
+}
+
+.card-hover:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 12px 28px -4px rgba(100, 116, 139, 0.14), 0 4px 12px -2px rgba(100, 116, 139, 0.08);
+  border-color: rgb(199 210 254);
+}
+
+.btn-primary-hover {
+  transition: transform 0.2s ease, box-shadow 0.2s ease, background-color 0.2s ease;
+}
+
+.btn-primary-hover:hover:not(:disabled) {
+  transform: translateY(-1px);
+  box-shadow: 0 6px 16px rgba(79, 70, 229, 0.35);
+}
+
+.btn-primary-hover:active:not(:disabled) {
+  transform: translateY(0);
+  box-shadow: 0 2px 8px rgba(79, 70, 229, 0.25);
+}
+
+.btn-secondary-hover {
+  transition: transform 0.2s ease, box-shadow 0.2s ease, background-color 0.2s ease, color 0.2s ease;
+}
+
+.btn-secondary-hover:hover:not(:disabled) {
+  transform: translateY(-1px);
+  box-shadow: 0 4px 12px rgba(100, 116, 139, 0.12);
+}
+
+.icon-btn-hover {
+  transition: transform 0.2s ease, background-color 0.2s ease, color 0.2s ease;
+}
+
+.icon-btn-hover:hover:not(:disabled) {
+  transform: scale(1.08);
+}
+
+.chip-hover {
+  transition: transform 0.2s ease, box-shadow 0.2s ease, background-color 0.2s ease, color 0.2s ease;
+}
+
+.chip-hover:hover {
+  transform: scale(1.04);
+  box-shadow: 0 2px 8px rgba(100, 116, 139, 0.1);
+}
+
+.nav-item-hover {
+  transition: transform 0.2s ease, background-color 0.2s ease, color 0.2s ease;
+}
+
+.nav-item-hover:hover {
+  transform: translateX(3px);
+}
+
+.table-row-hover {
+  transition: background-color 0.2s ease, transform 0.2s ease;
+}
+
+.table-row-hover:hover {
+  background-color: rgb(248 250 252);
+}
+
+.link-hover {
+  transition: color 0.2s ease, gap 0.2s ease;
+}
+
+.link-hover:hover {
+  gap: 0.5rem;
+}
+
+.input-hover {
+  transition: border-color 0.2s ease, box-shadow 0.2s ease, background-color 0.2s ease;
+}
+
+.input-hover:hover {
+  border-color: rgb(199 210 254);
+}
+
+.input-hover:focus {
+  box-shadow: 0 0 0 3px rgba(99, 102, 241, 0.12);
+}
+
+.brand-logo-hover {
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.brand-logo-hover:hover {
+  transform: scale(1.08) rotate(-3deg);
+  box-shadow: 0 4px 14px rgba(79, 70, 229, 0.35);
+}
+
+.danger-btn-hover {
+  transition: transform 0.2s ease, box-shadow 0.2s ease, background-color 0.2s ease;
+}
+
+.danger-btn-hover:hover:not(:disabled) {
+  transform: translateY(-1px);
+  box-shadow: 0 4px 14px rgba(225, 29, 72, 0.25);
 }

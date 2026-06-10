@@ -18,7 +18,7 @@ export const Navbar: React.FC<NavbarProps> = ({ onMenuClick, onQuickAddClick }) 
       <div className="flex items-center gap-4">
         <button
           onClick={onMenuClick}
-          className="flex h-9 w-9 items-center justify-center rounded-lg text-slate-500 hover:bg-slate-50 focus:outline-none lg:hidden"
+          className="icon-btn-hover flex h-9 w-9 items-center justify-center rounded-lg text-slate-500 hover:bg-slate-50 focus:outline-none lg:hidden"
           id="mobile-menu-toggle"
         >
           <Menu className="h-5 w-5" />
@@ -34,7 +34,7 @@ export const Navbar: React.FC<NavbarProps> = ({ onMenuClick, onQuickAddClick }) 
       {/* Quick Actions / Indicators */}
       <div className="flex items-center gap-3">
         {/* Active Currency Badge */}
-        <div className="flex items-center gap-1.5 rounded-lg bg-slate-50 border border-slate-200 px-3 py-1.5 text-xs font-semibold text-slate-600">
+        <div className="chip-hover flex items-center gap-1.5 rounded-lg bg-slate-50 border border-slate-200 px-3 py-1.5 text-xs font-semibold text-slate-600">
           <Coins className="h-3.5 w-3.5 text-indigo-500" />
           <span>Currency: {state.currency} ({symbol})</span>
         </div>
@@ -42,7 +42,7 @@ export const Navbar: React.FC<NavbarProps> = ({ onMenuClick, onQuickAddClick }) 
         {/* Quick Add Button */}
         <button
           onClick={onQuickAddClick}
-          className="flex items-center gap-1.5 rounded-lg bg-indigo-600 px-4 py-1.5 text-xs font-medium text-white transition-colors hover:bg-indigo-700"
+          className="btn-primary-hover flex items-center gap-1.5 rounded-lg bg-indigo-600 px-4 py-1.5 text-xs font-medium text-white hover:bg-indigo-700"
           id="navbar-add-tx"
         >
           <Plus className="h-4 w-4" />

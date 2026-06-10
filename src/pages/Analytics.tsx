@@ -40,7 +40,7 @@ export const AnalyticsPage: React.FC = () => {
       {/* Analytics Insights Dashboard highlights */}
       <div className="grid grid-cols-1 gap-5 sm:grid-cols-3">
         {/* Highlight 1: Highest Spending Day of the week */}
-        <div className="rounded-2xl border border-gray-100 bg-white p-5 shadow-sm flex items-start gap-4">
+        <div className="card-hover rounded-2xl border border-gray-100 bg-white p-5 shadow-sm flex items-start gap-4">
           <div className="flex h-10 w-10 shrink-0 items-center justify-center rounded-xl bg-orange-50 text-orange-500">
             <Calendar className="h-5 w-5" />
           </div>
@@ -56,7 +56,7 @@ export const AnalyticsPage: React.FC = () => {
         </div>
 
         {/* Highlight 2: Annual Cumulative Net Savings */}
-        <div className="rounded-2xl border border-gray-100 bg-white p-5 shadow-sm flex items-start gap-4">
+        <div className="card-hover rounded-2xl border border-gray-100 bg-white p-5 shadow-sm flex items-start gap-4">
           <div className="flex h-10 w-10 shrink-0 items-center justify-center rounded-xl bg-violet-50 text-violet-500">
             <TrendingUp className="h-5 w-5" />
           </div>
@@ -72,7 +72,7 @@ export const AnalyticsPage: React.FC = () => {
         </div>
 
         {/* Highlight 3: Monthly Average expenses */}
-        <div className="rounded-2xl border border-gray-100 bg-white p-5 shadow-sm flex items-start gap-4">
+        <div className="card-hover rounded-2xl border border-gray-100 bg-white p-5 shadow-sm flex items-start gap-4">
           <div className="flex h-10 w-10 shrink-0 items-center justify-center rounded-xl bg-indigo-50 text-indigo-500">
             <Calculator className="h-5 w-5" />
           </div>
@@ -91,7 +91,7 @@ export const AnalyticsPage: React.FC = () => {
       {/* Main Charts block */}
       <div className="grid grid-cols-1 gap-6 lg:grid-cols-2">
         {/* Rolling 12-month Income vs Expenses Bar Chart */}
-        <div className="rounded-2xl border border-gray-100 bg-white p-5 shadow-sm">
+        <div className="card-hover rounded-2xl border border-gray-100 bg-white p-5 shadow-sm">
           <div className="mb-4">
             <h4 className="text-sm font-semibold text-gray-900">Monthly Cash Flow Dynamic</h4>
             <p className="text-[11px] text-gray-400">A rolling 12-month summary of total income stacked with expenses.</p>
@@ -148,7 +148,7 @@ export const AnalyticsPage: React.FC = () => {
         </div>
 
         {/* Savings Trend Line overlay */}
-        <div className="rounded-2xl border border-gray-100 bg-white p-5 shadow-sm">
+        <div className="card-hover rounded-2xl border border-gray-100 bg-white p-5 shadow-sm">
           <div className="mb-4">
             <h4 className="text-sm font-semibold text-gray-900">Net Savings Profile</h4>
             <p className="text-[11px] text-gray-400">Month-over-month trend analysis of net retained capital.</p>
@@ -164,7 +164,7 @@ export const AnalyticsPage: React.FC = () => {
           <p className="text-[11px] text-gray-400">Detailed overview of spending, percentage share, and registered limits.</p>
         </div>
 
-        <div className="w-full overflow-hidden rounded-2xl border border-gray-100 bg-white shadow-sm">
+        <div className="card-hover w-full overflow-hidden rounded-2xl border border-gray-100 bg-white shadow-sm">
           <table className="w-full border-collapse text-left text-xs text-gray-500">
             <thead className="bg-gray-50/75 text-[10px] font-mono font-bold uppercase tracking-wider text-gray-400 border-b border-gray-100">
               <tr>

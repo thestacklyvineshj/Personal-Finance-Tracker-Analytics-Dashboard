@@ -97,7 +97,7 @@ export const TransactionForm: React.FC<TransactionFormProps> = ({
           </h3>
           <button
             type="button"
-            className="rounded-lg p-1 text-slate-405 hover:bg-slate-50 hover:text-slate-800"
+            className="icon-btn-hover rounded-lg p-1 text-slate-405 hover:bg-slate-50 hover:text-slate-800"
             onClick={onClose}
           >
             <X className="h-4.5 w-4.5" />
@@ -111,10 +111,10 @@ export const TransactionForm: React.FC<TransactionFormProps> = ({
             <button
               type="button"
               onClick={() => setValue('type', 'expense', { shouldValidate: true })}
-              className={`rounded-lg py-2 text-xs font-semibold tracking-tight transition-all text-center ${
+              className={`chip-hover rounded-lg py-2 text-xs font-semibold tracking-tight text-center ${
                 selectedType === 'expense'
                   ? 'bg-rose-500 text-white shadow-xs'
-                  : 'text-slate-500 hover:text-slate-800'
+                  : 'text-slate-500 hover:bg-white hover:text-slate-800'
               }`}
             >
               Expense
@@ -122,10 +122,10 @@ export const TransactionForm: React.FC<TransactionFormProps> = ({
             <button
               type="button"
               onClick={() => setValue('type', 'income', { shouldValidate: true })}
-              className={`rounded-lg py-2 text-xs font-semibold tracking-tight transition-all text-center ${
+              className={`chip-hover rounded-lg py-2 text-xs font-semibold tracking-tight text-center ${
                 selectedType === 'income'
                   ? 'bg-emerald-500 text-white shadow-xs'
-                  : 'text-slate-500 hover:text-slate-800'
+                  : 'text-slate-500 hover:bg-white hover:text-slate-800'
               }`}
             >
               Income
@@ -139,7 +139,7 @@ export const TransactionForm: React.FC<TransactionFormProps> = ({
               <input
                 type="text"
                 placeholder="e.g., Grocery stock, Cafe, Freelance work"
-                className={`w-full rounded-xl border border-slate-200 bg-white px-3.5 py-2.5 text-xs text-slate-800 transition-all focus:border-indigo-500 focus:outline-none ${
+                className={`input-hover w-full rounded-xl border border-slate-200 bg-white px-3.5 py-2.5 text-xs text-slate-800 focus:border-indigo-500 focus:outline-none ${
                   errors.description ? 'border-rose-450 focus:border-rose-500' : ''
                 }`}
                 {...register('description')}
@@ -161,7 +161,7 @@ export const TransactionForm: React.FC<TransactionFormProps> = ({
                 type="number"
                 step="any"
                 placeholder="0.00"
-                className={`w-full rounded-xl border border-slate-200 bg-white pl-8 pr-3.5 py-2.5 text-xs text-slate-800 transition-all focus:border-indigo-500 focus:outline-none ${
+                className={`input-hover w-full rounded-xl border border-slate-200 bg-white pl-8 pr-3.5 py-2.5 text-xs text-slate-800 focus:border-indigo-500 focus:outline-none ${
                   errors.amount ? 'border-rose-450 focus:border-rose-500' : ''
                 }`}
                 {...register('amount', { valueAsNumber: true })}
@@ -178,7 +178,7 @@ export const TransactionForm: React.FC<TransactionFormProps> = ({
               <label className="text-xs font-semibold text-slate-600">Category</label>
               <div className="relative">
                 <select
-                  className={`w-full appearance-none rounded-xl border border-slate-200 bg-white px-3.5 py-2.5 text-xs text-slate-800 transition-all focus:border-indigo-500 focus:outline-none ${
+                  className={`input-hover w-full appearance-none rounded-xl border border-slate-200 bg-white px-3.5 py-2.5 text-xs text-slate-800 focus:border-indigo-500 focus:outline-none ${
                     errors.category ? 'border-rose-450 focus:border-rose-500' : ''
                   }`}
                   {...register('category')}
@@ -208,7 +208,7 @@ export const TransactionForm: React.FC<TransactionFormProps> = ({
                 </span>
                 <input
                   type="date"
-                  className={`w-full rounded-xl border border-slate-200 bg-white pl-8 pr-3.5 py-2.5 text-xs text-slate-800 transition-all focus:border-indigo-500 focus:outline-none ${
+                  className={`input-hover w-full rounded-xl border border-slate-200 bg-white pl-8 pr-3.5 py-2.5 text-xs text-slate-800 focus:border-indigo-500 focus:outline-none ${
                     errors.date ? 'border-rose-450 focus:border-rose-500' : ''
                   }`}
                   {...register('date')}
@@ -230,7 +230,7 @@ export const TransactionForm: React.FC<TransactionFormProps> = ({
               <textarea
                 placeholder="Provide other details here..."
                 rows={2}
-                className="w-full rounded-xl border border-slate-200 bg-white pl-8 pr-3.5 py-2.5 text-xs text-slate-800 transition-all focus:border-indigo-500 focus:outline-none"
+                className="input-hover w-full rounded-xl border border-slate-200 bg-white pl-8 pr-3.5 py-2.5 text-xs text-slate-800 focus:border-indigo-500 focus:outline-none"
                 {...register('notes')}
               />
             </div>
@@ -240,7 +240,7 @@ export const TransactionForm: React.FC<TransactionFormProps> = ({
           <div className="flex justify-end gap-3 pt-4 border-t border-slate-100">
             <button
               type="button"
-              className="rounded-xl border border-slate-200 bg-white px-4 py-2 text-xs font-semibold text-slate-600 transition-colors hover:bg-slate-50"
+              className="btn-secondary-hover rounded-xl border border-slate-200 bg-white px-4 py-2 text-xs font-semibold text-slate-600 hover:bg-slate-50"
               onClick={onClose}
             >
               Cancel
@@ -248,9 +248,9 @@ export const TransactionForm: React.FC<TransactionFormProps> = ({
             <button
               type="submit"
               disabled={!isValid}
-              className={`rounded-xl px-5 py-2 text-xs font-semibold text-white shadow-sm transition-all ${
+              className={`rounded-xl px-5 py-2 text-xs font-semibold text-white shadow-sm ${
                 isValid
-                  ? 'bg-indigo-600 hover:bg-indigo-700 hover:shadow-xs cursor-pointer'
+                  ? 'btn-primary-hover bg-indigo-600 hover:bg-indigo-700 cursor-pointer'
                   : 'bg-slate-100 text-slate-400 cursor-not-allowed'
               }`}
             >

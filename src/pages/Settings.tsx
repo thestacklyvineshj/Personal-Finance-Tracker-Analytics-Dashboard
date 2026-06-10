@@ -61,7 +61,7 @@ export const SettingsPage: React.FC = () => {
 
       <div className="grid grid-cols-1 gap-6 md:grid-cols-2">
         {/* Card 1: Currency Configuration */}
-        <div className="rounded-2xl border border-gray-100 bg-white p-5 shadow-sm space-y-4">
+        <div className="card-hover rounded-2xl border border-gray-100 bg-white p-5 shadow-sm space-y-4">
           <div className="flex items-center gap-1.5 text-xs font-bold text-gray-800 border-b border-gray-50 pb-2.5">
             <Coins className="h-4 w-4 text-indigo-500" />
             <span>Regional Currency Symbol</span>
@@ -79,10 +79,10 @@ export const SettingsPage: React.FC = () => {
               <button
                 key={curr.code}
                 onClick={() => handleCurrencyChange(curr.code)}
-                className={`flex flex-col items-center justify-center rounded-xl border p-3 text-center transition-all ${
+                className={`chip-hover flex flex-col items-center justify-center rounded-xl border p-3 text-center ${
                   currency === curr.code
                     ? 'border-indigo-600 bg-indigo-50/50 text-indigo-600'
-                    : 'border-gray-100 bg-white text-gray-500 hover:border-gray-200 hover:text-gray-900'
+                    : 'border-gray-100 bg-white text-gray-500 hover:border-indigo-200 hover:text-gray-900'
                 }`}
               >
                 <span className="text-xs font-bold leading-tight">{curr.label}</span>
@@ -93,7 +93,7 @@ export const SettingsPage: React.FC = () => {
         </div>
 
         {/* Card 2: Report Porting & Export controls */}
-        <div className="rounded-2xl border border-gray-100 bg-white p-5 shadow-sm space-y-4 flex flex-col justify-between">
+        <div className="card-hover rounded-2xl border border-gray-100 bg-white p-5 shadow-sm space-y-4 flex flex-col justify-between">
           <div>
             <div className="flex items-center gap-1.5 text-xs font-bold text-gray-800 border-b border-gray-50 pb-2.5">
               <Download className="h-4 w-4 text-indigo-500" />
@@ -106,7 +106,7 @@ export const SettingsPage: React.FC = () => {
 
           <button
             onClick={handleExportCSV}
-            className="w-full flex items-center justify-center gap-2 rounded-xl bg-indigo-650 py-2.5 text-xs font-semibold text-white transition-opacity hover:opacity-95"
+            className="btn-primary-hover w-full flex items-center justify-center gap-2 rounded-xl bg-indigo-650 py-2.5 text-xs font-semibold text-white hover:bg-indigo-700"
             disabled={transactions.length === 0}
           >
             <Download className="h-4 w-4" />
@@ -115,7 +115,7 @@ export const SettingsPage: React.FC = () => {
         </div>
 
         {/* Card 3: Custom Category Manager */}
-        <div className="rounded-2xl border border-gray-100 bg-white p-5 shadow-sm space-y-4 md:col-span-2">
+        <div className="card-hover rounded-2xl border border-gray-100 bg-white p-5 shadow-sm space-y-4 md:col-span-2">
           <div className="flex items-center gap-1.5 text-xs font-bold text-gray-800 border-b border-gray-50 pb-2.5">
             <Tag className="h-4 w-4 text-indigo-500" />
             <span>Custom Category Ledger Configurator</span>
@@ -131,12 +131,12 @@ export const SettingsPage: React.FC = () => {
               placeholder="e.g. Pet Care, Self Grooming, Coffee"
               value={newCategoryName}
               onChange={(e) => setNewCategoryName(e.target.value)}
-              className="flex-1 rounded-xl border border-gray-150 bg-white px-3.5 py-2 text-xs text-gray-800 focus:border-indigo-500 focus:outline-none"
+              className="input-hover flex-1 rounded-xl border border-gray-150 bg-white px-3.5 py-2 text-xs text-gray-800 focus:border-indigo-500 focus:outline-none"
               required
             />
             <button
               type="submit"
-              className="flex items-center gap-1.5 rounded-xl bg-indigo-600 px-4 py-2 text-xs font-semibold text-white transition-opacity hover:opacity-95"
+              className="btn-primary-hover flex items-center gap-1.5 rounded-xl bg-indigo-600 px-4 py-2 text-xs font-semibold text-white hover:bg-indigo-700"
             >
               <Plus className="h-3.5 w-3.5" />
               <span>Add Category</span>
@@ -148,13 +148,13 @@ export const SettingsPage: React.FC = () => {
             {categories.map((cat) => (
               <span
                 key={cat}
-                className="inline-flex items-center gap-1.5 rounded-full bg-gray-50 border border-gray-100 pl-3 pr-1.5 py-1 text-xs font-semibold text-gray-650 hover:bg-gray-100/50"
+                className="chip-hover inline-flex items-center gap-1.5 rounded-full bg-gray-50 border border-gray-100 pl-3 pr-1.5 py-1 text-xs font-semibold text-gray-650 hover:bg-gray-100/50"
               >
                 <span>{cat}</span>
                 <button
                   type="button"
                   onClick={() => handleDeleteCategory(cat)}
-                  className="rounded-full p-0.5 text-gray-400 hover:bg-gray-200 hover:text-red-500"
+                  className="icon-btn-hover rounded-full p-0.5 text-gray-400 hover:bg-gray-200 hover:text-red-500"
                   title="Remove category tag"
                 >
                   <Trash2 className="h-3 w-3" />
@@ -165,7 +165,7 @@ export const SettingsPage: React.FC = () => {
         </div>
 
         {/* Card 4: Destruction Wipe Zone */}
-        <div className="rounded-2xl border border-red-100 bg-red-50/5 p-5 shadow-sm space-y-4 md:col-span-2">
+        <div className="card-hover rounded-2xl border border-red-100 bg-red-50/5 p-5 shadow-sm space-y-4 md:col-span-2">
           <div className="flex items-center gap-1.5 text-xs font-bold text-red-600 border-b border-red-100/30 pb-2.5">
             <HeartCrack className="h-4 w-4 text-red-500" />
             <span>Destructive Action Zone</span>
@@ -183,7 +183,7 @@ export const SettingsPage: React.FC = () => {
 
             <button
               onClick={() => setIsConfirmOpen(true)}
-              className="rounded-xl border border-red-200 bg-red-50 text-red-650 px-4 py-2.5 text-xs font-semibold hover:bg-red-100 transition-colors shrink-0"
+              className="danger-btn-hover rounded-xl border border-red-200 bg-red-50 text-red-650 px-4 py-2.5 text-xs font-semibold hover:bg-red-100 shrink-0"
             >
               System Reset...
             </button>

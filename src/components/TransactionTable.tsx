@@ -31,7 +31,7 @@ export const TransactionTable: React.FC<TransactionTableProps> = ({
   onSortChange,
 }) => {
   return (
-    <div className="w-full overflow-hidden rounded-2xl border border-slate-200 bg-white shadow-sm">
+    <div className="card-hover w-full overflow-hidden rounded-2xl border border-slate-200 bg-white shadow-sm">
       <div className="overflow-x-auto">
         <table className="w-full border-collapse text-left text-xs text-slate-500">
           {/* Table headers */}
@@ -44,7 +44,7 @@ export const TransactionTable: React.FC<TransactionTableProps> = ({
                 <button
                   type="button"
                   onClick={() => onSortChange('date')}
-                  className="flex items-center gap-1 hover:text-slate-900"
+                  className="chip-hover flex items-center gap-1 rounded-md px-1 hover:text-slate-900"
                 >
                   <span>Date</span>
                   <ArrowUpDown className="h-3 w-3" />
@@ -65,7 +65,7 @@ export const TransactionTable: React.FC<TransactionTableProps> = ({
                 <button
                   type="button"
                   onClick={() => onSortChange('amount')}
-                  className="flex items-center gap-1 hover:text-slate-900"
+                  className="chip-hover flex items-center gap-1 rounded-md px-1 hover:text-slate-900"
                 >
                   <span>Amount</span>
                   <ArrowUpDown className="h-3 w-3" />
@@ -87,7 +87,7 @@ export const TransactionTable: React.FC<TransactionTableProps> = ({
             {transactions.map((tx) => {
               const isIncome = tx.type === 'income';
               return (
-                <tr key={tx.id} className="hover:bg-slate-50 transition-colors">
+                <tr key={tx.id} className="table-row-hover">
                   {/* Type icon indicator */}
                   <td className="whitespace-nowrap px-6 py-3.5">
                     {isIncome ? (
@@ -138,14 +138,14 @@ export const TransactionTable: React.FC<TransactionTableProps> = ({
                     <div className="flex items-center justify-end gap-1.5">
                       <button
                         onClick={() => onEdit(tx)}
-                        className="rounded-lg p-1.5 text-slate-400 hover:bg-slate-100 hover:text-indigo-600 transition-colors"
+                        className="icon-btn-hover rounded-lg p-1.5 text-slate-400 hover:bg-slate-100 hover:text-indigo-600"
                         title="Edit Transaction"
                       >
                         <Edit3 className="h-4 w-4" />
                       </button>
                       <button
                         onClick={() => onDelete(tx.id)}
-                        className="rounded-lg p-1.5 text-slate-400 hover:bg-slate-100 hover:text-red-500 transition-colors"
+                        className="icon-btn-hover rounded-lg p-1.5 text-slate-400 hover:bg-slate-100 hover:text-red-500"
                         title="Delete Transaction"
                       >
                         <Trash2 className="h-4 w-4" />
